@@ -1,35 +1,37 @@
-ZING BUILDNOW CORE LICENCE AGREEMENT
+ZING CORE LICENCE AGREEMENT
 
-This License Agreement (the "Agreement") is a legal agreement between you and 
-Zing Dev Limited (“Zing”). By downloading the BuildNow Core software, which 
-includes source code, you are agreeing to be bound by the terms of this Agreement. 
+This Licence Agreement (the "Agreement") is a legal agreement between you and 
+Zing Dev Limited (“Zing”). By downloading the Core software (the "Software", 
+meaning the Core software, including source code, documentation and any updates 
+provided by Zing), you are agreeing to be bound by the terms of this Agreement. 
 If you do not agree to the terms of this Agreement, promptly destroy any and all 
 copies of the Software that you have downloaded or reproduced and cease your use 
 of the Software.
 
 1.	GRANT OF LICENCE
   1.1.	Subject always to the terms of this Agreement, Zing grants to you the 
-        worldwide, non-exclusive, right to use the Software. 
+        worldwide, non-exclusive, non-transferable, non-sublicensable right to 
+        use the Software. 
   1.2.	In the event you use the Software other than in accordance with this 
         Agreement, your right to use the Software will immediately cease and 
         you must destroy any and all copies of the Software that you hold. 
 
 2.	PERMITTED USES
-  2.1.	The Software must only be used by you in connection with a 
-        BuildNow-enabled Twilio Flex account. If you cease to have a 
-        BuildNow-enabled Twilio Flex account you must cease to use the Software. 
+  2.1.	The Software must only be used by you if you have, at any time, had an active 
+        paid engagement with Zing. 
   2.2.	Subject to your compliance with the Prohibited Uses section of this Agreement, below, you may: 
     a)	use the Software in its original unmodified form;
     b)	reproduce the Software;
     c)	create derivative works (meaning works based on or in some way derived 
         from the Software) using the Software;
-    d)	use the Software, or such derivate works, for private use and / or for 
+    d)	use the Software, or such derivative works, for private use and / or for 
         commercial use, (together the “Permitted Uses”).
   2.3.	In relation to any use of the Software you must include a copy of this Agreement: 
-    a)	as a separate “licence.txt” file; and 
-    b)	in any derivative work at the beginning of all source code files, and 
-        viewable to a user in any executable such that the terms of this Agreement 
-        are reasonably brought to the attention of any party using the derivative work.
+    a)	as a separate “LICENSE” file; and 
+    b)	in any derivative work, by including a short notice at the beginning of all 
+        source code files referring to this Agreement, and by making this Agreement 
+        viewable to a user in any executable, such that its terms are reasonably 
+        brought to the attention of any party using the derivative work.
 
 3.	PROHIBITED USES
   3.1.	You acknowledge and accept that under no circumstances whatsoever shall you:
@@ -75,12 +77,12 @@ of the Software.
     c)	depletion of goodwill and / or similar losses; or 
     d)	loss or corruption of data or information; or 
     e)	pure economic loss; or 
-    f)	for any other special, indirect or consequential loss, costs, damages, charges or expenses, 
-        however arising out of our in connection with your use of the Software. 
-  7.3.	Zing shall have no liability for any loss damage caused by errors or omissions in the Software.
+    f)	other special, indirect or consequential loss, costs, damages, charges or expenses, 
+        however arising out of or in connection with your use of the Software. 
+  7.3.	Zing shall have no liability for any loss or damage caused by errors or omissions in the Software.
   7.4.	You agree that you have no remedy against Zing relating to your use of the Software.
 
-8.	GOVERNING LAW & JURSIDICTION
+8.	GOVERNING LAW & JURISDICTION
   8.1.	This Agreement and any dispute or claim arising out of or in connection with it or its 
         subject matter or formation (including non-contractual disputes or claims) shall be governed 
         by and interpreted in accordance with the law of England and Wales.
